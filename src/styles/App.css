@@ -1,1 +1,47 @@
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.dark {
+  background: #222;
+  color: white;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: 1px solid gray;
+  border-radius: 4px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li {
+  padding: 5px;
+}
